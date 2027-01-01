@@ -15,3 +15,6 @@ Dependências: Advanced Netherite 2.3.1 e Power Gems 1.0.
 Abra o repositório no GitHub e execute o workflow **Build Advanced PowerGems** em Actions, ou envie um commit para `main`/`master`. O workflow usa Java 21 e Gradle 8.14. O JAR será publicado como artefato da execução.
 
 A compilação e os testes dentro do Minecraft ainda precisam ser executados. Consulte `CHANGE_REPORT_PT_BR.txt` para pendências.
+
+
+Versão 1.0.2: receitas de ferraria aceitam todos os estágios de Netherite e efeitos das espadas conferidos. Consulte CHANGE_REPORT_PT_BR.txt.

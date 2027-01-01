@@ -4,7 +4,7 @@
     "item": "minecraft:netherite_upgrade_smithing_template"
   },
   "base": {
-    "tag": "advancednetherite:sword/netherite_diamond"
+    "tag": "advancedpowergems:smithing_base/sword"
   },
   "addition": {
     "item": "advancedpowergems:netherite_amethyst_ingot"

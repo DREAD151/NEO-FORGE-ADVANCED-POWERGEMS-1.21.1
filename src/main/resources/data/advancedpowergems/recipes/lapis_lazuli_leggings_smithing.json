@@ -4,7 +4,7 @@
     "item": "minecraft:netherite_upgrade_smithing_template"
   },
   "base": {
-    "tag": "advancednetherite:leggings/netherite_diamond"
+    "tag": "advancedpowergems:smithing_base/leggings"
   },
   "addition": {
     "item": "advancedpowergems:netherite_lapis_lazuli_ingot"

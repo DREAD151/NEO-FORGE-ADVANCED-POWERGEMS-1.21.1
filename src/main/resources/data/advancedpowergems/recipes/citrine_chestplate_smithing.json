@@ -4,7 +4,7 @@
     "item": "minecraft:netherite_upgrade_smithing_template"
   },
   "base": {
-    "tag": "advancednetherite:chestplate/netherite_diamond"
+    "tag": "advancedpowergems:smithing_base/chestplate"
   },
   "addition": {
     "item": "advancedpowergems:netherite_citrine_ingot"

@@ -1,32 +1,21 @@
-RELATÓRIO DE ALTERAÇÕES — ADVANCED POWERGEMS
-Minecraft 1.21.1 | NeoForge 21.1.268 | Java 21
+ADVANCED POWERGEMS 1.0.2 — RELATÓRIO DE ALTERAÇÕES
 
-1. EFEITOS DAS ARMADURAS
-Os bônus são aplicados no servidor enquanto as peças correspondentes estão equipadas. Cada peça da mesma gema aumenta o nível do efeito:
-- Gemas com efeito máximo V: 1 peça = II, 2 = III, 3 = IV, 4 = V.
-- Ametista e Topázio, com efeito máximo VI: 1 peça = III, 2 = IV, 3 = V, 4 = VI.
+1. Compatibilidade ampliada na bancada de ferraria
+Todas as receitas de evolução agora aceitam como base os cinco estágios: Netherite vanilla, Netherite + Ferro, Netherite + Ouro, Netherite + Esmeralda e Netherite + Diamante. Isso foi aplicado a capacetes, peitorais, calças, botas, espadas, picaretas, machados, pás e enxadas. O molde continua sendo o Netherite Upgrade Smithing Template, e cada lingote Power Gem continua sendo o item de adição.
 
-Distribuição registrada nesta versão:
-- Ametista: Força + Visão Noturna.
-- Topázio: Velocidade + Graça dos Golfinhos (velocidade de nado).
-- Citrino: Resistência ao Fogo.
-- Peridoto: Pressa.
-- Safira: Resistência.
-- Água-marinha: Salto Elevado.
-- Turmalina: Regeneração + Herói da Vila.
-- Lápis-lazúli: Respiração Aquática + Poder do Condutor.
+2. Efeitos das espadas conferidos no código
+- Ametista: Wither II por 5 segundos.
+- Topázio: Lentidão com amplificador 127 por 3 segundos.
+- Citrino: incendeia o alvo por 5 segundos.
+- Peridoto: Veneno II por 5 segundos.
+- Safira: Fraqueza por 5 segundos.
+- Água-marinha: lança o alvo para cima.
+- Turmalina: cura o atacante em 4 pontos de vida (2 corações).
+- Lápis-lazúli: Cegueira por 4 segundos e Náusea por 5 segundos.
+Os efeitos são aplicados no servidor ao acertar um inimigo. Há um cooldown de 8 ticks para o jogador.
 
-2. LINGOTES APRIMORADOS
-Foram mantidas as oito receitas de lingote aprimorado. Cada receita usa o lingote Netherite + Diamante do Advanced Netherite no centro e quatro Power Gems refinadas da mesma gema nas posições acima, abaixo, esquerda e direita.
+3. Ajuste adicional na progressão dos efeitos de armadura
+Corrigida a escala dos seis efeitos com máximo V: 1 peça começa no nível II e quatro peças chegam ao nível V. Ametista e Topázio permanecem com progressão até VI.
 
-3. BANCADA DE FERRARIA
-Foram adicionadas receitas de evolução para as oito gemas, cobrindo capacete, peitoral, calças, botas, espada, picareta, machado, pá e enxada. O molde utilizado é o molde de melhoria de Netherite vanilla, igual ao usado nas receitas de ferraria do Advanced Netherite. A base é o equipamento Netherite + Diamante correspondente e a adição é o lingote aprimorado da gema.
-
-4. SUPER POWER GEM
-Foram removidos do registro do addon os oito itens chamados *_amplified_gem e suas receitas de fabricação. Eles não são necessários para esta progressão.
-
-5. LIMITAÇÕES / TESTES
-- O código-fonte foi atualizado e os arquivos JSON foram validados.
-- Não foi possível executar a compilação Gradle neste ambiente porque o comando Gradle não está instalado. O pacote inclui workflow do GitHub Actions para compilar com Gradle 8.14 e Java 21.
-- A implementação da ressurreição da Turmalina ainda não está concluída nesta revisão.
-- Os efeitos de armadura, receitas de ferraria e compatibilidade em jogo ainda precisam ser testados no Minecraft; não considerar esta versão como JAR pronto.
+Versão do mod: 1.0.2.
+Observação: as alterações foram verificadas estaticamente nos arquivos e JSON. Não foi possível executar Gradle/Minecraft neste ambiente; a compilação precisa ser confirmada pelo GitHub Actions.

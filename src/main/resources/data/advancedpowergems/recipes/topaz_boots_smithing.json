@@ -4,7 +4,7 @@
     "item": "minecraft:netherite_upgrade_smithing_template"
   },
   "base": {
-    "tag": "advancednetherite:boots/netherite_diamond"
+    "tag": "advancedpowergems:smithing_base/boots"
   },
   "addition": {
     "item": "advancedpowergems:netherite_topaz_ingot"

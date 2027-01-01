@@ -25,12 +25,12 @@ public final class ArmorPowerHandler {
 
         apply(player, "amethyst", MobEffects.DAMAGE_BOOST, MobEffects.NIGHT_VISION, 6);
         apply(player, "topaz", MobEffects.MOVEMENT_SPEED, MobEffects.DOLPHINS_GRACE, 6);
-        apply(player, "citrine", MobEffects.FIRE_RESISTANCE, null, 4);
-        apply(player, "peridot", MobEffects.DIG_SPEED, null, 4);
-        apply(player, "sapphire", MobEffects.DAMAGE_RESISTANCE, null, 4);
-        apply(player, "aquamarine", MobEffects.JUMP, null, 4);
-        apply(player, "tourmaline", MobEffects.REGENERATION, MobEffects.HERO_OF_THE_VILLAGE, 4);
-        apply(player, "lapis_lazuli", MobEffects.WATER_BREATHING, MobEffects.CONDUIT_POWER, 4);
+        apply(player, "citrine", MobEffects.FIRE_RESISTANCE, null, 5);
+        apply(player, "peridot", MobEffects.DIG_SPEED, null, 5);
+        apply(player, "sapphire", MobEffects.DAMAGE_RESISTANCE, null, 5);
+        apply(player, "aquamarine", MobEffects.JUMP, null, 5);
+        apply(player, "tourmaline", MobEffects.REGENERATION, MobEffects.HERO_OF_THE_VILLAGE, 5);
+        apply(player, "lapis_lazuli", MobEffects.WATER_BREATHING, MobEffects.CONDUIT_POWER, 5);
     }
 
     private static void apply(Player player, String gem, Holder<MobEffect> primary, Holder<MobEffect> secondary, int maxLevel) {
