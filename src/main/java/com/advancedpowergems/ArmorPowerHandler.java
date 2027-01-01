@@ -57,11 +57,11 @@ public final class ArmorPowerHandler {
     private static void apply(Player player, String gem, Holder<MobEffect> primary,
                               Holder<MobEffect> secondary, int maxLevel) {
         int pieces = countPieces(player, gem);
-        if (pieces == 0) {
-            player.removeEffect(primary);
-            if (secondary != null) player.removeEffect(secondary);
-            return;
-        }
+        // Never remove an effect when this addon has no matching armor equipped.
+        // Mob effects are shared by effect type, so removeEffect() would also erase
+        // the same effect supplied by Power Gems, vanilla, or another mod.
+        // Simply stop refreshing it; the instance naturally expires on its own.
+        if (pieces == 0) return;
         // Max-V effects progress II-V; max-VI effects progress III-VI.
         int amplifier = (maxLevel == 5 ? 1 : 2) + pieces - 1;
         player.addEffect(new MobEffectInstance(primary, 30, amplifier, true, false, true));
