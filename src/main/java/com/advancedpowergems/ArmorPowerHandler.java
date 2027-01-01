@@ -1,5 +1,6 @@
 package com.advancedpowergems;
 
+import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffect;
@@ -32,7 +33,7 @@ public final class ArmorPowerHandler {
         apply(player, "lapis_lazuli", MobEffects.WATER_BREATHING, MobEffects.CONDUIT_POWER, 4);
     }
 
-    private static void apply(Player player, String gem, MobEffect primary, MobEffect secondary, int maxLevel) {
+    private static void apply(Player player, String gem, Holder<MobEffect> primary, Holder<MobEffect> secondary, int maxLevel) {
         int pieces = 0;
         for (EquipmentSlot slot : new EquipmentSlot[]{EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET}) {
             ItemStack stack = player.getItemBySlot(slot);
