@@ -1,21 +1,21 @@
-ADVANCED POWERGEMS 1.0.2 — RELATÓRIO DE ALTERAÇÕES
+ADVANCED POWERGEMS 1.0.3 — RELATÓRIO DE ALTERAÇÕES
 
-1. Compatibilidade ampliada na bancada de ferraria
-Todas as receitas de evolução agora aceitam como base os cinco estágios: Netherite vanilla, Netherite + Ferro, Netherite + Ouro, Netherite + Esmeralda e Netherite + Diamante. Isso foi aplicado a capacetes, peitorais, calças, botas, espadas, picaretas, machados, pás e enxadas. O molde continua sendo o Netherite Upgrade Smithing Template, e cada lingote Power Gem continua sendo o item de adição.
+MUDANÇA DESTA VERSÃO
 
-2. Efeitos das espadas conferidos no código
-- Ametista: Wither II por 5 segundos.
-- Topázio: Lentidão com amplificador 127 por 3 segundos.
-- Citrino: incendeia o alvo por 5 segundos.
-- Peridoto: Veneno II por 5 segundos.
-- Safira: Fraqueza por 5 segundos.
-- Água-marinha: lança o alvo para cima.
-- Turmalina: cura o atacante em 4 pontos de vida (2 corações).
-- Lápis-lazúli: Cegueira por 4 segundos e Náusea por 5 segundos.
-Os efeitos são aplicados no servidor ao acertar um inimigo. Há um cooldown de 8 ticks para o jogador.
+Todas as receitas de evolução na bancada de ferraria exigem o Molde de Melhoria de Netherita (minecraft:netherite_upgrade_smithing_template). Não são utilizados moldes de acabamento de armadura, como Sentinela, Dunas, Costa ou outros.
 
-3. Ajuste adicional na progressão dos efeitos de armadura
-Corrigida a escala dos seis efeitos com máximo V: 1 peça começa no nível II e quatro peças chegam ao nível V. Ametista e Topázio permanecem com progressão até VI.
+A exigência vale para as 72 receitas de evolução dos equipamentos PowerGem: armaduras, espadas, picaretas, machados, pás e enxadas.
 
-Versão do mod: 1.0.2.
-Observação: as alterações foram verificadas estaticamente nos arquivos e JSON. Não foi possível executar Gradle/Minecraft neste ambiente; a compilação precisa ser confirmada pelo GitHub Actions.
+Cada receita mantém a estrutura: molde de melhoria de Netherita + equipamento-base aceito + lingote da Power Gem correspondente. O resultado é o equipamento PowerGem correspondente.
+
+COMPATIBILIDADE E BASE
+
+As receitas continuam usando as tags de base do projeto para aceitar os estágios de equipamento do Advanced Netherite previstos na versão 1.0.2. O molde exigido é o mesmo molde de melhoria de Netherita usado na progressão de Netherite, não um molde de acabamento cosmético.
+
+VALIDAÇÃO
+
+Foram inspecionados os 72 arquivos de receita de ferraria: todos declaram minecraft:netherite_upgrade_smithing_template como template. A alteração de versão e a documentação foram atualizadas. A compilação Gradle e o funcionamento dentro do Minecraft ainda precisam ser confirmados pelo GitHub Actions e por teste no jogo.
+
+Versão do mod: 1.0.3.
+Minecraft: 1.21.1.
+NeoForge: 21.1.268.

@@ -17,4 +17,4 @@ Abra o repositório no GitHub e execute o workflow **Build Advanced PowerGems** 
 A compilação e os testes dentro do Minecraft ainda precisam ser executados. Consulte `CHANGE_REPORT_PT_BR.txt` para pendências.
 
 
-Versão 1.0.2: receitas de ferraria aceitam todos os estágios de Netherite e efeitos das espadas conferidos. Consulte CHANGE_REPORT_PT_BR.txt.
+Versão 1.0.3: confirmação e padronização documentada do uso obrigatório do Molde de Melhoria de Netherita (molde de ferraria) em todas as receitas de evolução para equipamentos PowerGem. As receitas continuam aceitando os estágios suportados do Advanced Netherite. Consulte CHANGE_REPORT_PT_BR.txt.
