@@ -11,13 +11,11 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.neoforge.event.entity.living.LivingDeathEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 
-/** Applies gem armor powers and the one-use Tourmaline resurrection. */
+/** Applies the armor powers supplied by Advanced PowerGems. */
 @EventBusSubscriber(modid = AdvancedPowerGems.MOD_ID)
 public final class ArmorPowerHandler {
-    private static final String TOURMALINE_READY = "advancedpowergems_tourmaline_ready";
     private static final EquipmentSlot[] ARMOR_SLOTS = {
             EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET
     };
@@ -34,13 +32,11 @@ public final class ArmorPowerHandler {
         apply(player, "peridot", MobEffects.DIG_SPEED, null, 5);
         apply(player, "sapphire", MobEffects.DAMAGE_RESISTANCE, null, 5);
         apply(player, "aquamarine", MobEffects.JUMP, null, 5);
+        // Tourmaline Amplified keeps its own Regeneration progression and Hero
+        // of the Village. No resurrection handler is registered in this version.
         apply(player, "tourmaline", MobEffects.REGENERATION, MobEffects.HERO_OF_THE_VILLAGE, 5);
         apply(player, "lapis_lazuli", MobEffects.WATER_BREATHING, MobEffects.CONDUIT_POWER, 5);
 
-        // The resurrection re-arms only after the complete four-piece Tourmaline set is restored.
-        if (countPieces(player, "tourmaline") == 4) {
-            player.getPersistentData().putBoolean(TOURMALINE_READY, true);
-        }
     }
 
     private static int countPieces(Player player, String gem) {
@@ -69,24 +65,4 @@ public final class ArmorPowerHandler {
             player.addEffect(new MobEffectInstance(secondary, 30, amplifier, true, false, true));
     }
 
-    @SubscribeEvent
-    public static void onPlayerDeath(LivingDeathEvent event) {
-        if (!(event.getEntity() instanceof Player player) || player.level().isClientSide) return;
-        if (countPieces(player, "tourmaline") != 4) return;
-
-        // A missing key means the player has not used this set's resurrection yet.
-        if (player.getPersistentData().contains(TOURMALINE_READY)
-                && !player.getPersistentData().getBoolean(TOURMALINE_READY)) return;
-
-        // Consume one random Tourmaline armor piece permanently, as requested for the set power.
-        EquipmentSlot consumedSlot = ARMOR_SLOTS[player.getRandom().nextInt(ARMOR_SLOTS.length)];
-        player.setItemSlot(consumedSlot, ItemStack.EMPTY);
-        player.getPersistentData().putBoolean(TOURMALINE_READY, false);
-        player.setHealth(1.0F);
-        player.invulnerableTime = 60;
-        player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 900, 1));
-        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 1));
-        player.addEffect(new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 800, 0));
-        event.setCanceled(true);
-    }
 }

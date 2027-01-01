@@ -34,3 +34,10 @@ VERSÃO 1.0.6 — CORREÇÕES DA REVISÃO
 - Removidos modelos e traduções órfãos das antigas gemas amplificadas, que não são itens registrados nem requisito de progressão.
 - Validação estática realizada; compilação e teste dentro do Minecraft ainda precisam ser confirmados pelo GitHub Actions e pelo jogo.
 \n\nVersão 1.0.7 — correção de compatibilidade de efeitos\n- ArmorPowerHandler não chama mais removeEffect() quando não há peças da gema equipadas.\n- Isso evita apagar efeitos compartilhados por tipo que foram concedidos pelo Power Gems original, pelo Minecraft ou por outros mods (incluindo Graça dos Golfinhos).\n- Ao retirar a armadura, o addon apenas deixa de renovar seu efeito; a instância já aplicada termina naturalmente.\n
+
+VERSÃO 1.0.9 — TURMALINA
+- Restaurada a Regeneração na armadura de Turmalina Amplificada, mantendo a progressão já definida: 1 peça = Regeneração II; 2 = III; 3 = IV; 4 = V.
+- Herói da Vila continua aplicado junto com a Regeneração, na mesma progressão.
+- A habilidade de ressurreição permanece removida; não há evento de ressurreição registrado nesta versão.
+- A armadura normal de Turmalina do Power Gems não é contada pelo addon: o handler só reconhece itens do namespace advancedpowergems com o prefixo tourmaline_amplified_. Assim, sem peças amplificadas, o addon não aplica nem renova Regeneração.
+- Compilação e teste dentro do Minecraft ainda precisam ser confirmados pelo GitHub Actions e pelo jogo.

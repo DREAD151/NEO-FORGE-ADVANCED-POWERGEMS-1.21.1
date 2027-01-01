@@ -22,3 +22,11 @@ Static JSON validation passed for 80 recipes: 8 shaped crafting and 72 smithing 
 - Sword special powers now respect their cooldown.
 - Removed orphan amplified-gem item models/translations.
 - Static checks only; Gradle build and in-game behavior remain unverified.
+
+
+1.0.9 TOURMALINE UPDATE
+- Restored Regeneration to amplified Tourmaline with the established max-V progression (1/2/3/4 pieces -> II/III/IV/V).
+- Hero of the Village remains paired with Regeneration at the same level.
+- Resurrection remains removed; no resurrection event handler is registered.
+- Only items in the advancedpowergems namespace with the tourmaline_amplified_ prefix are counted. Normal Power Gems Tourmaline armor is not counted or refreshed by this addon.
+- Build and in-game tests are still required.

@@ -18,3 +18,8 @@ A compilação e os testes dentro do Minecraft ainda precisam ser executados. Co
 
 
 Versão 1.0.3: confirmação e padronização documentada do uso obrigatório do Molde de Melhoria de Netherita (molde de ferraria) em todas as receitas de evolução para equipamentos PowerGem. As receitas continuam aceitando os estágios suportados do Advanced Netherite. Consulte CHANGE_REPORT_PT_BR.txt.
+
+
+## Version 1.0.9 — Tourmaline behavior
+
+Amplified Tourmaline retains Regeneration and Hero of the Village: one piece grants level II, two level III, three level IV, and four level V. The resurrection ability remains removed. The addon only applies these effects while matching Advanced PowerGems amplified Tourmaline armor is equipped; normal Power Gems Tourmaline armor is not counted by this handler.
