@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "tag": "advancedpowergems:smithing_base/boots"
+  },
+  "addition": {
+    "item": "advancedpowergems:netherite_aquamarine_ingot"
+  },
+  "result": {
+    "id": "advancedpowergems:aquamarine_amplified_boots"
+  }
+}

@@ -1,21 +1,22 @@
-ADVANCED POWERGEMS 1.0.3 — RELATÓRIO DE ALTERAÇÕES
+RELATÓRIO DE ALTERAÇÕES — ADVANCED POWERGEMS 1.0.4
+Minecraft 1.21.1 | NeoForge 21.1.268 | Java 21
 
-MUDANÇA DESTA VERSÃO
+CORREÇÕES DE RECEITAS
+- Corrigido o caminho dos arquivos de receitas: no formato de dados do Minecraft 1.21.1, as receitas devem ficar em data/<namespace>/recipe (singular), e não em recipes (plural). Isso impedia o jogo de carregar as receitas anteriores.
+- Corrigidas as oito receitas dos lingotes para usar os itens reais de Power Gems 1.0 (power_gem_*), em vez dos itens brutos de gema.
+- Cada lingote usa quatro Power Gems correspondentes e um lingote Netherite + Diamante do Advanced Netherite, mantendo o padrão em cruz e os cantos vazios.
 
-Todas as receitas de evolução na bancada de ferraria exigem o Molde de Melhoria de Netherita (minecraft:netherite_upgrade_smithing_template). Não são utilizados moldes de acabamento de armadura, como Sentinela, Dunas, Costa ou outros.
+BANCADA DE FERRARIA
+- Mantidas as 72 receitas: 8 gemas x 9 equipamentos (4 peças de armadura, espada e 4 ferramentas).
+- Todas exigem o Molde de Melhoria de Netherita vanilla.
+- A adição é o lingote da Power Gem correspondente.
+- As tags de base aceitam Netherite normal e os estágios Ferro, Ouro, Esmeralda e Diamante do Advanced Netherite.
 
-A exigência vale para as 72 receitas de evolução dos equipamentos PowerGem: armaduras, espadas, picaretas, machados, pás e enxadas.
+VALIDAÇÃO ESTÁTICA
+- 80 arquivos de receita encontrados no diretório correto (8 crafting_shaped + 72 smithing_transform).
+- Todos os 80 arquivos passaram pela leitura/validação JSON.
+- Conferidos os identificadores dos oito Power Gems e dos oito lingotes de saída.
+- Conferido o molde e o campo de adição nas 72 receitas de ferraria.
 
-Cada receita mantém a estrutura: molde de melhoria de Netherita + equipamento-base aceito + lingote da Power Gem correspondente. O resultado é o equipamento PowerGem correspondente.
-
-COMPATIBILIDADE E BASE
-
-As receitas continuam usando as tags de base do projeto para aceitar os estágios de equipamento do Advanced Netherite previstos na versão 1.0.2. O molde exigido é o mesmo molde de melhoria de Netherita usado na progressão de Netherite, não um molde de acabamento cosmético.
-
-VALIDAÇÃO
-
-Foram inspecionados os 72 arquivos de receita de ferraria: todos declaram minecraft:netherite_upgrade_smithing_template como template. A alteração de versão e a documentação foram atualizadas. A compilação Gradle e o funcionamento dentro do Minecraft ainda precisam ser confirmados pelo GitHub Actions e por teste no jogo.
-
-Versão do mod: 1.0.3.
-Minecraft: 1.21.1.
-NeoForge: 21.1.268.
+LIMITAÇÃO
+- Não foi possível executar Gradle nesta sessão; portanto, esta fonte ainda precisa passar pelo GitHub Actions e por teste dentro do Minecraft. Não considerar como JAR compilado/testado.

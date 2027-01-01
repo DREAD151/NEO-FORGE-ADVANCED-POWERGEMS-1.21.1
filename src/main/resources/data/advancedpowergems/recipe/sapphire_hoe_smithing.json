@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "tag": "advancedpowergems:smithing_base/hoe"
+  },
+  "addition": {
+    "item": "advancedpowergems:netherite_sapphire_ingot"
+  },
+  "result": {
+    "id": "advancedpowergems:netherite_sapphire_hoe"
+  }
+}
