@@ -14,7 +14,7 @@ public final class ModCreativeTab {
     public static void register(IEventBus bus) {
         TABS.register("advanced_powergems", () -> CreativeModeTab.builder()
                 .title(Component.translatable("itemGroup.advancedpowergems"))
-                .icon(() -> new ItemStack(ModItems.AMETHYST_GEM.get()))
+                .icon(() -> new ItemStack(ModItems.AMETHYST_NETHERITE.get()))
                 .displayItems((parameters, output) -> ModItems.ITEMS.getEntries()
                         .forEach(entry -> output.accept(entry.get())))
                 .build());

@@ -1,17 +1,17 @@
-# Advanced PowerGems (source iteration)
+# Advanced PowerGems
 
-Addon source for Minecraft 1.21.1 / NeoForge 21.1.268 / Java 21.
+Addon para Minecraft 1.21.1 / NeoForge 21.1.268 / Java 21.
 
-Requires Advanced Netherite 2.3.1 and Power Gems 1.0. This addon is intended to add eight Netherite+Power Gem armor sets and swords without replacing the original mods' items.
+Dependências: Advanced Netherite 2.3.1 e Power Gems 1.0.
 
-## Armor progression
+## O que está incluído
+- Oito conjuntos de armadura e oito espadas temáticas, além das ferramentas e lingotes aprimorados.
+- Bônus de armadura por quantidade de peças equipadas; veja `CHANGE_REPORT_PT_BR.txt` para a tabela de efeitos e níveis.
+- Oito receitas de lingotes aprimorados e receitas de ferraria para evoluir armaduras e equipamentos a partir do tier Netherite + Diamond.
+- A bancada usa o molde de melhoria de Netherite vanilla, como nas receitas do Advanced Netherite.
+- Não há item Super Power Gem / `*_amplified_gem` na progressão.
 
-Each new armor piece is crafted in a 3x3 crafting grid: the matching Netherite+Diamond armor piece goes in the center, and four original Power Gems of the same type go above, below, left, and right. The output is the corresponding Netherite+Power Gem armor piece.
+## Compilar
+Abra o repositório no GitHub e execute o workflow **Build Advanced PowerGems** em Actions, ou envie um commit para `main`/`master`. O workflow usa Java 21 e Gradle 8.14. O JAR será publicado como artefato da execução.
 
-## Visual direction
-
-Armor item icons and worn layers are derived from Advanced Netherite's Netherite+Diamond textures. The diamond accent color is changed to match each Power Gem. The chestplate carries a small matching Power Gem emblem in the center. Swords use the Netherite+Diamond sword visual as their base.
-
-## Build
-
-Use the included GitHub Actions workflow to build with Java 21 and Gradle. This package has not yet been compiled or tested in Minecraft; do not treat it as a finished JAR.
+A compilação e os testes dentro do Minecraft ainda precisam ser executados. Consulte `CHANGE_REPORT_PT_BR.txt` para pendências.

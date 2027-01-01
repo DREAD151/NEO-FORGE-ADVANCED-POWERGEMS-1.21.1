@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "tag": "advancednetherite:helmet/netherite_diamond"
+  },
+  "addition": {
+    "item": "advancedpowergems:netherite_peridot_ingot"
+  },
+  "result": {
+    "id": "advancedpowergems:peridot_amplified_helmet"
+  }
+}

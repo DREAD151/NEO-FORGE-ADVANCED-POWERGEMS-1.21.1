@@ -1,0 +1,32 @@
+RELATÓRIO DE ALTERAÇÕES — ADVANCED POWERGEMS
+Minecraft 1.21.1 | NeoForge 21.1.268 | Java 21
+
+1. EFEITOS DAS ARMADURAS
+Os bônus são aplicados no servidor enquanto as peças correspondentes estão equipadas. Cada peça da mesma gema aumenta o nível do efeito:
+- Gemas com efeito máximo V: 1 peça = II, 2 = III, 3 = IV, 4 = V.
+- Ametista e Topázio, com efeito máximo VI: 1 peça = III, 2 = IV, 3 = V, 4 = VI.
+
+Distribuição registrada nesta versão:
+- Ametista: Força + Visão Noturna.
+- Topázio: Velocidade + Graça dos Golfinhos (velocidade de nado).
+- Citrino: Resistência ao Fogo.
+- Peridoto: Pressa.
+- Safira: Resistência.
+- Água-marinha: Salto Elevado.
+- Turmalina: Regeneração + Herói da Vila.
+- Lápis-lazúli: Respiração Aquática + Poder do Condutor.
+
+2. LINGOTES APRIMORADOS
+Foram mantidas as oito receitas de lingote aprimorado. Cada receita usa o lingote Netherite + Diamante do Advanced Netherite no centro e quatro Power Gems refinadas da mesma gema nas posições acima, abaixo, esquerda e direita.
+
+3. BANCADA DE FERRARIA
+Foram adicionadas receitas de evolução para as oito gemas, cobrindo capacete, peitoral, calças, botas, espada, picareta, machado, pá e enxada. O molde utilizado é o molde de melhoria de Netherite vanilla, igual ao usado nas receitas de ferraria do Advanced Netherite. A base é o equipamento Netherite + Diamante correspondente e a adição é o lingote aprimorado da gema.
+
+4. SUPER POWER GEM
+Foram removidos do registro do addon os oito itens chamados *_amplified_gem e suas receitas de fabricação. Eles não são necessários para esta progressão.
+
+5. LIMITAÇÕES / TESTES
+- O código-fonte foi atualizado e os arquivos JSON foram validados.
+- Não foi possível executar a compilação Gradle neste ambiente porque o comando Gradle não está instalado. O pacote inclui workflow do GitHub Actions para compilar com Gradle 8.14 e Java 21.
+- A implementação da ressurreição da Turmalina ainda não está concluída nesta revisão.
+- Os efeitos de armadura, receitas de ferraria e compatibilidade em jogo ainda precisam ser testados no Minecraft; não considerar esta versão como JAR pronto.

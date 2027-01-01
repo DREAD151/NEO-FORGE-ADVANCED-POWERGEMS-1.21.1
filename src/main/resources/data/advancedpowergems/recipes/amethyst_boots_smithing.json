@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "tag": "advancednetherite:boots/netherite_diamond"
+  },
+  "addition": {
+    "item": "advancedpowergems:netherite_amethyst_ingot"
+  },
+  "result": {
+    "id": "advancedpowergems:amethyst_amplified_boots"
+  }
+}

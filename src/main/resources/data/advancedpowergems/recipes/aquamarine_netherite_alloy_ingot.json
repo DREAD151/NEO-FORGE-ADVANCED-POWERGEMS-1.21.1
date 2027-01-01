@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GNG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "powergems:aquamarine"
+    },
+    "N": {
+      "item": "advancednetherite:netherite_diamond_ingot"
+    }
+  },
+  "result": {
+    "id": "advancedpowergems:netherite_aquamarine_ingot",
+    "count": 1
+  }
+}

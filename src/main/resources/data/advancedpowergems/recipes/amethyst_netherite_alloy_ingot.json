@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GNG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "powergems:amethyst"
+    },
+    "N": {
+      "item": "advancednetherite:netherite_diamond_ingot"
+    }
+  },
+  "result": {
+    "id": "advancedpowergems:netherite_amethyst_ingot",
+    "count": 1
+  }
+}
