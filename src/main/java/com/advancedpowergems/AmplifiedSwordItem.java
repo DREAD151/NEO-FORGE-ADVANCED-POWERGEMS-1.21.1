@@ -29,7 +29,7 @@ public final class AmplifiedSwordItem extends SwordItem {
             case LIFESTEAL -> attacker.heal(4.0F);
             case DISORIENT -> {
                 target.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 80, 0));
-                target.addEffect(new MobEffectInstance(MobEffects.NAUSEA, 100, 0));
+                target.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 100, 0));
             }
         }
         if (attacker instanceof Player player) player.getCooldowns().addCooldown(this, 8);

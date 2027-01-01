@@ -24,10 +24,10 @@ public final class ModItems {
 
     // Advanced Netherite-style Power Gem tools and alloy ingots.
     private static DeferredItem<Item> alloy(String id){ return ITEMS.register(id,()->new Item(new Item.Properties())); }
-    private static DeferredItem<PickaxeItem> pickaxe(String id){ return ITEMS.register(id,()->new PickaxeItem(TIER,1.0f,-2.8f,new Item.Properties())); }
-    private static DeferredItem<AxeItem> axe(String id){ return ITEMS.register(id,()->new AxeItem(TIER,5.0f,-3.0f,new Item.Properties())); }
-    private static DeferredItem<ShovelItem> shovel(String id){ return ITEMS.register(id,()->new ShovelItem(TIER,1.5f,-3.0f,new Item.Properties())); }
-    private static DeferredItem<HoeItem> hoe(String id){ return ITEMS.register(id,()->new HoeItem(TIER,-4.0f,0.0f,new Item.Properties())); }
+    private static DeferredItem<PickaxeItem> pickaxe(String id){ return ITEMS.register(id,()->new PickaxeItem(TIER,new Item.Properties().attributes(PickaxeItem.createAttributes(TIER,1.0f,-2.8f)))); }
+    private static DeferredItem<AxeItem> axe(String id){ return ITEMS.register(id,()->new AxeItem(TIER,new Item.Properties().attributes(AxeItem.createAttributes(TIER,5.0f,-3.0f)))); }
+    private static DeferredItem<ShovelItem> shovel(String id){ return ITEMS.register(id,()->new ShovelItem(TIER,new Item.Properties().attributes(ShovelItem.createAttributes(TIER,1.5f,-3.0f)))); }
+    private static DeferredItem<HoeItem> hoe(String id){ return ITEMS.register(id,()->new HoeItem(TIER,new Item.Properties().attributes(HoeItem.createAttributes(TIER,-4.0f,0.0f)))); }
     public static final DeferredItem<Item> AMETHYST_NETHERITE = alloy("netherite_amethyst_ingot");
     public static final DeferredItem<PickaxeItem> AMETHYST_PICKAXE = pickaxe("netherite_amethyst_pickaxe");
     public static final DeferredItem<AxeItem> AMETHYST_AXE = axe("netherite_amethyst_axe");
