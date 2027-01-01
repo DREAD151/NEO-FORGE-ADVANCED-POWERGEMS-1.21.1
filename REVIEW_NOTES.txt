@@ -13,3 +13,12 @@ Crafting recipes now use the actual Power Gems 1.0 refined item IDs:
 - lapis_lazuli -> powergems:power_gem_water
 
 Static JSON validation passed for 80 recipes: 8 shaped crafting and 72 smithing transforms. Gradle build and in-game testing remain outstanding.
+
+
+1.0.6 REVIEW
+- Corrected enchantment tag namespace to minecraft and populated vanilla supported-item categories.
+- Added persistent Tourmaline full-set resurrection with one armor piece consumed and re-arming only after full set restoration.
+- Set effects now refresh every 20 ticks and are removed when no matching piece remains.
+- Sword special powers now respect their cooldown.
+- Removed orphan amplified-gem item models/translations.
+- Static checks only; Gradle build and in-game behavior remain unverified.

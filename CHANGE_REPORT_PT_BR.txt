@@ -20,3 +20,16 @@ VALIDAÇÃO ESTÁTICA
 
 LIMITAÇÃO
 - Não foi possível executar Gradle nesta sessão; portanto, esta fonte ainda precisa passar pelo GitHub Actions e por teste dentro do Minecraft. Não considerar como JAR compilado/testado.
+
+
+Versão 1.0.5: adicionadas tags de encantabilidade para armaduras, espadas e ferramentas Power Gems, incluindo categorias de proteção, armas, mineração, durabilidade e desaparecimento.
+
+
+VERSÃO 1.0.6 — CORREÇÕES DA REVISÃO
+- Tags de encantamento movidas para o namespace minecraft, nos grupos consultados pelos encantamentos vanilla.
+- Categorias de armadura, espada, arma, mineração, durabilidade e desaparecimento incluem os equipamentos Power Gems.
+- Efeitos de conjunto atualizados a cada segundo e removidos quando nenhuma peça da gema correspondente está equipada.
+- Ressurreição da Turmalina implementada: exige quatro peças, salva o estado no jogador, consome permanentemente uma peça aleatória ao salvar da morte e só rearma quando o conjunto completo é recomposto.
+- Recarga das habilidades especiais das espadas agora impede a reaplicação do efeito durante o cooldown.
+- Removidos modelos e traduções órfãos das antigas gemas amplificadas, que não são itens registrados nem requisito de progressão.
+- Validação estática realizada; compilação e teste dentro do Minecraft ainda precisam ser confirmados pelo GitHub Actions e pelo jogo.

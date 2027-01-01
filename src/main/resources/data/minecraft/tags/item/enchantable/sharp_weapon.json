@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "advancedpowergems:netherite_amethyst_amplified_sword",
+    "advancedpowergems:netherite_topaz_amplified_sword",
+    "advancedpowergems:netherite_citrine_amplified_sword",
+    "advancedpowergems:netherite_peridot_amplified_sword",
+    "advancedpowergems:netherite_sapphire_amplified_sword",
+    "advancedpowergems:netherite_aquamarine_amplified_sword",
+    "advancedpowergems:netherite_tourmaline_amplified_sword",
+    "advancedpowergems:netherite_lapis_lazuli_amplified_sword",
+    "advancedpowergems:netherite_amethyst_axe",
+    "advancedpowergems:netherite_topaz_axe",
+    "advancedpowergems:netherite_citrine_axe",
+    "advancedpowergems:netherite_peridot_axe",
+    "advancedpowergems:netherite_sapphire_axe",
+    "advancedpowergems:netherite_aquamarine_axe",
+    "advancedpowergems:netherite_tourmaline_axe",
+    "advancedpowergems:netherite_lapis_lazuli_axe"
+  ]
+}

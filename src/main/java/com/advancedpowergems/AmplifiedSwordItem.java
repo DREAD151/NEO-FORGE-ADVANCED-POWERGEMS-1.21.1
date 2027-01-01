@@ -19,6 +19,7 @@ public final class AmplifiedSwordItem extends SwordItem {
     @Override public boolean hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         boolean result = super.hurtEnemy(stack, target, attacker);
         if (attacker.level().isClientSide || !target.isAlive()) return result;
+        if (attacker instanceof Player player && player.getCooldowns().isOnCooldown(this)) return result;
         switch (power) {
             case WITHER -> target.addEffect(new MobEffectInstance(MobEffects.WITHER, 100, 1));
             case PARALYSIS -> target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 127));
