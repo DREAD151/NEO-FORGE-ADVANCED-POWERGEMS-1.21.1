@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="OpenAI"
+description='''Adds amplified Power Gems, armor and swords. Requires Advanced Netherite and Power Gems.'''
+[[dependencies.advancedpowergems]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,)"
+side="BOTH"
+[[dependencies.advancedpowergems]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+side="BOTH"
+[[dependencies.advancedpowergems]]
+modId="advancednetherite"
+type="required"
+versionRange="[2.3.1,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.advancedpowergems]]
+modId="powergems"
+type="required"
+versionRange="[1.0,)"
+ordering="AFTER"
+side="BOTH"

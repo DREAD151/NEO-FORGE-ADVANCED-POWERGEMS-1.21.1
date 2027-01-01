@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BAB",
+    "CNC",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "item": "powergems:amethyst"
+    },
+    "B": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "C": {
+      "item": "minecraft:echo_shard"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "advancedpowergems:amethyst_amplified_gem",
+    "count": 1
+  }
+}

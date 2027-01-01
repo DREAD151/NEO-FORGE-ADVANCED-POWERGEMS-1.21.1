@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BAB",
+    "CNC",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "item": "powergems:citrine"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "C": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "advancedpowergems:citrine_amplified_gem",
+    "count": 1
+  }
+}

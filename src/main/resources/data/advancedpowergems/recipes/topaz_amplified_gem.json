@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BAB",
+    "CNC",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "item": "powergems:topaz"
+    },
+    "B": {
+      "item": "minecraft:gold_ingot"
+    },
+    "C": {
+      "item": "minecraft:blaze_powder"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "advancedpowergems:topaz_amplified_gem",
+    "count": 1
+  }
+}

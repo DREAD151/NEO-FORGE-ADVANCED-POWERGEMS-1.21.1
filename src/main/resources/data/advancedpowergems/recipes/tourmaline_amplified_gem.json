@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BAB",
+    "CNC",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "item": "powergems:tourmaline"
+    },
+    "B": {
+      "item": "minecraft:pink_dye"
+    },
+    "C": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "advancedpowergems:tourmaline_amplified_gem",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BAB",
+    "CNC",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "item": "powergems:aquamarine"
+    },
+    "B": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "C": {
+      "item": "minecraft:heart_of_the_sea"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "advancedpowergems:aquamarine_amplified_gem",
+    "count": 1
+  }
+}

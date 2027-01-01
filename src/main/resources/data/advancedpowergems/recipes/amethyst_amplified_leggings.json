@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " # ",
+    "#A#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "powergems:amethyst"
+    },
+    "A": {
+      "item": "advancednetherite:netherite_diamond_leggings"
+    }
+  },
+  "result": {
+    "id": "advancedpowergems:amethyst_amplified_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,29 @@
+Advanced PowerGems - visual iteration 2
+
+Approved direction:
+- Armor visuals are based on Advanced Netherite Netherite+Diamond textures.
+- Only the Diamond accent palette is hue-shifted to the corresponding Power Gem color.
+- Chestplates have a small Power Gem emblem centered on the chest.
+- Swords use the Netherite+Diamond sword icon as the base and receive the corresponding gem color.
+- The previous concept of a separate/supreme amplified Power Gem item is abandoned.
+
+Armor upgrade recipes:
+- Shaped 3x3 crafting recipe.
+- Netherite+Diamond armor piece in the center.
+- Four original Power Gems of the matching type above, below, left, and right.
+- Output is the matching Netherite+Power Gem armor piece.
+- Lapis original item ID: powergems:lapis_lazuli_gem.
+
+Texture assets:
+- 32 inventory item textures (8 sets x 4 armor pieces).
+- 8 sword item textures.
+- 16 worn armor layer textures (8 sets x layer_1/layer_2).
+- Worn armor layers recolored from Advanced Netherite Diamond layers; chest emblem included on layer_1 torso UV.
+
+Build status:
+- This is a source/assets iteration, not a compiled JAR.
+- Gradle build has not been run in this environment.
+- Runtime behavior, armor effects, sword effects, and multiplayer testing still require validation.
+
+
+Visual update: added subtle bright crystal-facet glints to the colored inlay on each tool head, keeping the Advanced Netherite silhouette and 16x16 pixel-art proportions.

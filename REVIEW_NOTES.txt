@@ -1,0 +1,16 @@
+REVISÃO DA BASE — 31/12/2026
+
+Ajustes realizados nesta revisão:
+- Espadas amplificadas passaram a usar uma classe própria com as oito habilidades on-hit previstas.
+- Adicionadas 48 receitas JSON: 8 gemas amplificadas, 32 peças de armadura e 8 espadas. As gemas usam as gemas originais de `powergems` mais materiais vanilla.
+- Adicionada aba criativa própria.
+- Adicionadas traduções pt_BR.
+- Adicionados ícones de inventário para as 32 peças e texturas de camada para os conjuntos.
+- Mantidas as dependências obrigatórias dos dois mods originais.
+
+PENDÊNCIAS IMPORTANTES (não declarar como concluído):
+- A implementação dos bônus de armadura por peças equipadas ainda precisa ser feita.
+- A Ressurreição da Turmalina ainda precisa de implementação robusta (persistência/cooldown/peça consumida/multiplayer).
+- Os modelos de armadura e suas texturas precisam ser conferidos visualmente no cliente; as texturas geradas são placeholders pixel-art iniciais.
+- A compilação Gradle e o teste dentro do Minecraft não foram executados neste ambiente.
+- A lentidão nível 127 e os efeitos de controle devem ser testados para balanceamento e compatibilidade com servidores.

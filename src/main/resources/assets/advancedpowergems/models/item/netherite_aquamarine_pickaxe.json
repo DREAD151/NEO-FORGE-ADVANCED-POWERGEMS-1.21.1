@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "advancedpowergems:item/netherite_aquamarine_pickaxe"
+  }
+}

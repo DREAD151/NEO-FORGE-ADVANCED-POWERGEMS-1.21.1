@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "advancedpowergems:item/netherite_sapphire_amplified_sword"
+  }
+}

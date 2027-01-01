@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " # ",
+    "#A#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "powergems:sapphire"
+    },
+    "A": {
+      "item": "advancednetherite:netherite_diamond_boots"
+    }
+  },
+  "result": {
+    "id": "advancedpowergems:sapphire_amplified_boots",
+    "count": 1
+  }
+}

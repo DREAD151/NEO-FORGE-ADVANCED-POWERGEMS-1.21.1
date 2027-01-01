@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "advancedpowergems:item/netherite_tourmaline_ingot"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    " N ",
+    " S "
+  ],
+  "key": {
+    "G": {
+      "item": "advancedpowergems:topaz_amplified_gem"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "advancednetherite:netherite_diamond_sword"
+    }
+  },
+  "result": {
+    "id": "advancedpowergems:netherite_topaz_amplified_sword",
+    "count": 1
+  }
+}
